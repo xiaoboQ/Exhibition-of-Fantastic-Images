@@ -1,0 +1,461 @@
+{
+  "format": "beadpixel-palette",
+  "formatVersion": 1,
+  "id": "builtin:basic-32",
+  "name": "基础 32 色",
+  "sourceType": "BUILTIN",
+  "version": 1,
+  "metadata": {
+    "description": "用于测试和通用像素画的基础色盘"
+  },
+  "colors": [
+    {
+      "id": "BASIC-001",
+      "name": "基础色 001",
+      "rgb": [
+        17,
+        17,
+        17
+      ],
+      "hex": "#111111",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-002",
+      "name": "基础色 002",
+      "rgb": [
+        59,
+        59,
+        59
+      ],
+      "hex": "#3B3B3B",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-003",
+      "name": "基础色 003",
+      "rgb": [
+        119,
+        119,
+        119
+      ],
+      "hex": "#777777",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-004",
+      "name": "基础色 004",
+      "rgb": [
+        185,
+        185,
+        185
+      ],
+      "hex": "#B9B9B9",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-005",
+      "name": "基础色 005",
+      "rgb": [
+        244,
+        241,
+        234
+      ],
+      "hex": "#F4F1EA",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-006",
+      "name": "基础色 006",
+      "rgb": [
+        255,
+        255,
+        255
+      ],
+      "hex": "#FFFFFF",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-007",
+      "name": "基础色 007",
+      "rgb": [
+        122,
+        31,
+        31
+      ],
+      "hex": "#7A1F1F",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-008",
+      "name": "基础色 008",
+      "rgb": [
+        200,
+        55,
+        55
+      ],
+      "hex": "#C83737",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-009",
+      "name": "基础色 009",
+      "rgb": [
+        240,
+        106,
+        99
+      ],
+      "hex": "#F06A63",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-010",
+      "name": "基础色 010",
+      "rgb": [
+        243,
+        170,
+        161
+      ],
+      "hex": "#F3AAA1",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-011",
+      "name": "基础色 011",
+      "rgb": [
+        110,
+        43,
+        22
+      ],
+      "hex": "#6E2B16",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-012",
+      "name": "基础色 012",
+      "rgb": [
+        198,
+        90,
+        34
+      ],
+      "hex": "#C65A22",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-013",
+      "name": "基础色 013",
+      "rgb": [
+        241,
+        153,
+        0
+      ],
+      "hex": "#F19900",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-014",
+      "name": "基础色 014",
+      "rgb": [
+        246,
+        200,
+        49
+      ],
+      "hex": "#F6C831",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-015",
+      "name": "基础色 015",
+      "rgb": [
+        255,
+        229,
+        150
+      ],
+      "hex": "#FFE596",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-016",
+      "name": "基础色 016",
+      "rgb": [
+        91,
+        95,
+        23
+      ],
+      "hex": "#5B5F17",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-017",
+      "name": "基础色 017",
+      "rgb": [
+        143,
+        174,
+        51
+      ],
+      "hex": "#8FAE33",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-018",
+      "name": "基础色 018",
+      "rgb": [
+        192,
+        218,
+        114
+      ],
+      "hex": "#C0DA72",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-019",
+      "name": "基础色 019",
+      "rgb": [
+        31,
+        101,
+        80
+      ],
+      "hex": "#1F6550",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-020",
+      "name": "基础色 020",
+      "rgb": [
+        55,
+        167,
+        132
+      ],
+      "hex": "#37A784",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-021",
+      "name": "基础色 021",
+      "rgb": [
+        112,
+        214,
+        183
+      ],
+      "hex": "#70D6B7",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-022",
+      "name": "基础色 022",
+      "rgb": [
+        31,
+        95,
+        119
+      ],
+      "hex": "#1F5F77",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-023",
+      "name": "基础色 023",
+      "rgb": [
+        46,
+        154,
+        180
+      ],
+      "hex": "#2E9AB4",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-024",
+      "name": "基础色 024",
+      "rgb": [
+        115,
+        208,
+        223
+      ],
+      "hex": "#73D0DF",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-025",
+      "name": "基础色 025",
+      "rgb": [
+        41,
+        59,
+        120
+      ],
+      "hex": "#293B78",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-026",
+      "name": "基础色 026",
+      "rgb": [
+        82,
+        105,
+        199
+      ],
+      "hex": "#5269C7",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-027",
+      "name": "基础色 027",
+      "rgb": [
+        142,
+        163,
+        240
+      ],
+      "hex": "#8EA3F0",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-028",
+      "name": "基础色 028",
+      "rgb": [
+        94,
+        43,
+        117
+      ],
+      "hex": "#5E2B75",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-029",
+      "name": "基础色 029",
+      "rgb": [
+        154,
+        78,
+        170
+      ],
+      "hex": "#9A4EAA",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-030",
+      "name": "基础色 030",
+      "rgb": [
+        214,
+        146,
+        210
+      ],
+      "hex": "#D692D2",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-031",
+      "name": "基础色 031",
+      "rgb": [
+        163,
+        111,
+        75
+      ],
+      "hex": "#A36F4B",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    },
+    {
+      "id": "BASIC-032",
+      "name": "基础色 032",
+      "rgb": [
+        213,
+        177,
+        138
+      ],
+      "hex": "#D5B18A",
+      "enabled": true,
+      "sourceType": "BUILTIN",
+      "aliases": [],
+      "metadata": {}
+    }
+  ]
+}
